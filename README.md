@@ -153,7 +153,7 @@ A computer vision application that classifies vehicle damage from images using a
 
 Have an AI project in mind? I'm open to internships, collaborations and interesting problems. Let's build something intelligent together.
 
-- 💼 **LinkedIn:** *add your LinkedIn profile URL here*
+- 💼 **LinkedIn:** *https://www.linkedin.com/in/manish-18226a2a6/*
 - 🐙 **GitHub:** [@Manish-00001](https://github.com/Manish-00001)
 
 ---
